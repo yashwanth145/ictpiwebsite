@@ -193,8 +193,8 @@ function LoginForm() {
           <AppLogo variant="card" alt="ICTPI Logo" priority />
         </div>
 
-        <p className="text-center text-gray-600 mb-8 text-sm">
-          Sign in with your ICTPI Member ID
+        <p className="text-center text-black mb-8 text-md">
+          Existing User Login 
         </p>
 
         {justRegistered && (
@@ -252,8 +252,11 @@ function LoginForm() {
                 href="/register"
                 className="text-[#0a1f44] font-semibold text-sm hover:underline"
               >
-                New Member Registration
+                New User Login 
               </Link>
+              <p className="text-center text-black mb-8 text-sm">
+          For ICTPI users creating on LMS login for the first time .
+        </p>
             </div>
           </div>
         </div>
